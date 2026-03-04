@@ -1,0 +1,11 @@
+PORT=8080
+JWT_SECRET=mock-sso-secret-change-in-prod
+JWT_EXPIRES_IN=3600
+
+# Danh sách users: format USER_<USERNAME>=<userId>|<role>|<password>
+USER_ADMIN=U001|ADMIN|admin123
+USER_NAMPD=U002|LOAN_OFFICER|password
+USER_TESTER=U003|VIEWER|test123
+
+# Apps được phép redirect về (whitelist, cách nhau bởi dấu phẩy)
+ALLOWED_ORIGINS=http://localhost:4200,http://localhost:4201,http://localhost:3000
